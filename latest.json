@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "date": "2026-12-24",
-  "zip": "versoes/dark-editor-2.1.0.zip",
-  "sha256": "596921a9675b12cb4695d466b5dc51b748c7b68461c9c54dbd4e88cef28e40e6",
-  "notes": "**Dark Editor 2.1**\n\n- Cópias diferentes entre si: sorteio espalhado + o app compara as cópias do mesmo vídeo e refaz a parecida.\n- Velocidade variável e micro-cortes nas pausas (o som acompanha).\n- Mistura de quadros (sem fantasma na troca de cena).\n- Câmera na mão, perspectiva 3D leve, lente leve, linhas espelhadas, tons divididos, luz vazando, limpar e regranular.\n- Timbre, vibrato invisível, tom que muda no vídeo e áudio regravado (MP3).\n- O aprendizado ganhou 13 botões novos, todos com limite para não estragar o vídeo."
+  "zip": "versoes/dark-editor-2.2.0.zip",
+  "sha256": "53389a089439a36038b4b1473e7891144b1660da66dc4b64048658c5b521a5ae",
+  "notes": "**Dark Editor 2.2: aprendizado Universal**\n\n- Novo tipo de preset «Universal»: bom em tela cheia e dentro de templates em geral.\n- Cada cópia de teste é conferida em tela cheia e dentro de um template sorteado (faixa em cima, faixa embaixo, capa no fundo e o seu template).\n- As cópias do mesmo vídeo são comparadas entre si: se ficarem parecidas, ele sobe as edições que dão variedade.\n- O teste usa o mesmo sorteio espalhado da exportação.\n- Prova final mais dura: 2 cópias novas por vídeo, templates novos e conferência entre as cópias."
 }
