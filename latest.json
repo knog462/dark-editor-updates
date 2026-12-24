@@ -1,7 +1,7 @@
 {
-  "version": "2.2.0",
+  "version": "2.2.1",
   "date": "2026-12-24",
-  "zip": "versoes/dark-editor-2.2.0.zip",
-  "sha256": "53389a089439a36038b4b1473e7891144b1660da66dc4b64048658c5b521a5ae",
-  "notes": "**Dark Editor 2.2: aprendizado Universal**\n\n- Novo tipo de preset «Universal»: bom em tela cheia e dentro de templates em geral.\n- Cada cópia de teste é conferida em tela cheia e dentro de um template sorteado (faixa em cima, faixa embaixo, capa no fundo e o seu template).\n- As cópias do mesmo vídeo são comparadas entre si: se ficarem parecidas, ele sobe as edições que dão variedade.\n- O teste usa o mesmo sorteio espalhado da exportação.\n- Prova final mais dura: 2 cópias novas por vídeo, templates novos e conferência entre as cópias."
+  "zip": "versoes/dark-editor-2.2.1.zip",
+  "sha256": "7b3d06f478fa5b3fc7fe2fb4bc457accf7ca6defdcf49934bcb880156cafdea9",
+  "notes": "**Dark Editor 2.2.1: correção**\n\n- Corrige o erro «module 'torch.jit' has no attribute 'load'»: o PyTorch 2.16 (lançado agora) não abre mais o modelo da IA SSCD.\n- Ao abrir, se o app achar o PyTorch 2.16, ele oferece trocar para a 2.15 com um clique.\n- As próximas instalações já ficam na versão que funciona."
 }
