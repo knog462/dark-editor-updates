@@ -1,7 +1,7 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "date": "2026-12-24",
-  "zip": "versoes/dark-editor-2.0.0.zip",
-  "sha256": "7279903d91db2a89c0e18ebc1cd9f28342ecc6f23c8cf1b2ddc029e64722b43f",
-  "notes": "**Dark Editor 2.0**\n\n- Interface nova: menu por tarefa (Variar vídeos, Fila, Aprender preset, Conferir detectores, Meus presets, Configurações, Ajuda).\n- Variar em 3 passos, com etiquetas do que o preset faz; ajuste fino escondido em «Ajuste fino (avançado)».\n- Prévia antes × depois: um quadro do original e o mesmo da cópia, com linha para arrastar.\n- Barra de progresso fixa embaixo: «Vídeo X de N · faltam ~Y min», com Pausar/Continuar e Cancelar.\n- IA ISC (5º detector) fora do aprendizado.\n- Botão «Atualizar»: as próximas versões chegam por aqui, sem mexer nos seus presets e configurações.\n- Abre mais rápido."
+  "zip": "versoes/dark-editor-2.1.0.zip",
+  "sha256": "596921a9675b12cb4695d466b5dc51b748c7b68461c9c54dbd4e88cef28e40e6",
+  "notes": "**Dark Editor 2.1**\n\n- Cópias diferentes entre si: sorteio espalhado + o app compara as cópias do mesmo vídeo e refaz a parecida.\n- Velocidade variável e micro-cortes nas pausas (o som acompanha).\n- Mistura de quadros (sem fantasma na troca de cena).\n- Câmera na mão, perspectiva 3D leve, lente leve, linhas espelhadas, tons divididos, luz vazando, limpar e regranular.\n- Timbre, vibrato invisível, tom que muda no vídeo e áudio regravado (MP3).\n- O aprendizado ganhou 13 botões novos, todos com limite para não estragar o vídeo."
 }
