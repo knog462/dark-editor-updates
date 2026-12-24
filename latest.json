@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "date": "2026-12-24",
+  "zip": "versoes/dark-editor-2.0.0.zip",
+  "sha256": "7279903d91db2a89c0e18ebc1cd9f28342ecc6f23c8cf1b2ddc029e64722b43f",
+  "notes": "**Dark Editor 2.0**\n\n- Interface nova: menu por tarefa (Variar vídeos, Fila, Aprender preset, Conferir detectores, Meus presets, Configurações, Ajuda).\n- Variar em 3 passos, com etiquetas do que o preset faz; ajuste fino escondido em «Ajuste fino (avançado)».\n- Prévia antes × depois: um quadro do original e o mesmo da cópia, com linha para arrastar.\n- Barra de progresso fixa embaixo: «Vídeo X de N · faltam ~Y min», com Pausar/Continuar e Cancelar.\n- IA ISC (5º detector) fora do aprendizado.\n- Botão «Atualizar»: as próximas versões chegam por aqui, sem mexer nos seus presets e configurações.\n- Abre mais rápido."
+}
