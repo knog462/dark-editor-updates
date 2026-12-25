@@ -1,7 +1,7 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.0",
   "date": "2026-12-25",
-  "zip": "versoes/dark-editor-2.3.0.zip",
-  "sha256": "c5a460ccd1c56ffb574581d9cc96933a42d6600cfc061e0198c28d19842409e8",
-  "notes": "Aprender preset: mede o peso e o estrago de cada edição e sobe primeiro as que dão mais diferença com menos estrago; «Enxugar no final» tira as edições que não fazem falta. Corrige as linhas espelhadas ligadas sozinhas."
+  "zip": "versoes/dark-editor-2.4.0.zip",
+  "sha256": "db2c9e8b122bd24d64e3922c0a99a891d810e873aa5d5a288a0ee54f9d3e7d03",
+  "notes": "**Dark Editor 2.4.0: Aprender preset mais rápido e mais claro**\n\n- Rodadas mais rápidas: trecho de 20 s em tela cheia; templates e vídeo inteiro na prova final.\n- Rodada aprovada com 90% das cópias (uma cópia no limite não trava mais tudo).\n- Medição de peso corrigida (mesmo sorteio em todos os testes).\n- Aviso quando um vídeo é bem mais difícil que os outros.\n- Tela do Aprender preset refeita, com o Andamento em palavras.\n- Detalhes do preset em palavras na tela Presets."
 }
