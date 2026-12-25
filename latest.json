@@ -1,7 +1,7 @@
 {
-  "version": "2.2.1",
-  "date": "2026-12-24",
-  "zip": "versoes/dark-editor-2.2.1.zip",
-  "sha256": "7b3d06f478fa5b3fc7fe2fb4bc457accf7ca6defdcf49934bcb880156cafdea9",
-  "notes": "**Dark Editor 2.2.1: correção**\n\n- Corrige o erro «module 'torch.jit' has no attribute 'load'»: o PyTorch 2.16 (lançado agora) não abre mais o modelo da IA SSCD.\n- Ao abrir, se o app achar o PyTorch 2.16, ele oferece trocar para a 2.15 com um clique.\n- As próximas instalações já ficam na versão que funciona."
+  "version": "2.3.0",
+  "date": "2026-12-25",
+  "zip": "versoes/dark-editor-2.3.0.zip",
+  "sha256": "c5a460ccd1c56ffb574581d9cc96933a42d6600cfc061e0198c28d19842409e8",
+  "notes": "Aprender preset: mede o peso e o estrago de cada edição e sobe primeiro as que dão mais diferença com menos estrago; «Enxugar no final» tira as edições que não fazem falta. Corrige as linhas espelhadas ligadas sozinhas."
 }
