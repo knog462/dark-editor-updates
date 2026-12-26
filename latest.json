@@ -1,7 +1,7 @@
 {
-  "version": "2.4.0",
-  "date": "2026-12-25",
-  "zip": "versoes/dark-editor-2.4.0.zip",
-  "sha256": "db2c9e8b122bd24d64e3922c0a99a891d810e873aa5d5a288a0ee54f9d3e7d03",
-  "notes": "**Dark Editor 2.4.0: Aprender preset mais rápido e mais claro**\n\n- Rodadas mais rápidas: trecho de 20 s em tela cheia; templates e vídeo inteiro na prova final.\n- Rodada aprovada com 90% das cópias (uma cópia no limite não trava mais tudo).\n- Medição de peso corrigida (mesmo sorteio em todos os testes).\n- Aviso quando um vídeo é bem mais difícil que os outros.\n- Tela do Aprender preset refeita, com o Andamento em palavras.\n- Detalhes do preset em palavras na tela Presets."
+  "version": "2.5.0",
+  "date": "2026-12-26",
+  "zip": "versoes/dark-editor-2.5.0.zip",
+  "sha256": "80e58cc038a5cb4f3cb7b163548fc57866d7a2211d9f0fb528b1b4131d2f70cd",
+  "notes": "**Dark Editor 2.5.0: aprender passando por vários templates**\n\n- Novo tipo «Vários templates» no Aprender preset: cada cópia é conferida num formato diferente; a tela cheia não precisa passar.\n- Formatos: faixa em cima, faixa embaixo, vídeo no meio com fundo diferente, Twitter claro, Twitter escuro, título em cima, moldura, meme e meme com figura ao lado.\n- Pasta com os seus templates: print 1080×1920 com o lugar do vídeo pintado de verde.\n- Botão «Ver como ficam»."
 }
