@@ -1,7 +1,7 @@
 {
-  "version": "2.5.0",
-  "date": "2026-12-26",
-  "zip": "versoes/dark-editor-2.5.0.zip",
-  "sha256": "80e58cc038a5cb4f3cb7b163548fc57866d7a2211d9f0fb528b1b4131d2f70cd",
-  "notes": "**Dark Editor 2.5.0: aprender passando por vários templates**\n\n- Novo tipo «Vários templates» no Aprender preset: cada cópia é conferida num formato diferente; a tela cheia não precisa passar.\n- Formatos: faixa em cima, faixa embaixo, vídeo no meio com fundo diferente, Twitter claro, Twitter escuro, título em cima, moldura, meme e meme com figura ao lado.\n- Pasta com os seus templates: print 1080×1920 com o lugar do vídeo pintado de verde.\n- Botão «Ver como ficam»."
+  "version": "2.6.0",
+  "date": "2026-12-27",
+  "zip": "versoes/dark-editor-2.6.0.zip",
+  "sha256": "ca0e91673a11fc4ef757c59272f5bce53cc9c73dbdcb5ab2de81d144e3d349aa",
+  "notes": "**Dark Editor 2.6.0: Medir edições, memória e mais velocidade**\n\n- Tela nova «Medir edições»: ficha de cada edição (diferença, variedade, estrago, melhor nível e veredito), combinações das melhores e preset com todas as boas.\n- Memória das edições: vídeo já medido não é medido de novo.\n- Aprender preset: continuar de onde parou (queda de luz), começar das melhores edições e garantir N cópias diferentes entre si.\n- Mais rápido: cada vídeo é analisado uma vez só e as cópias de teste das rodadas saem em 720p."
 }
