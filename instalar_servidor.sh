@@ -82,6 +82,8 @@ WantedBy=multi-user.target
 EOF
 systemctl daemon-reload
 systemctl enable -q $SERVICE
+pkill -f "servidor/bot.py" 2>/dev/null || true   # cópias antigas abertas à mão
+sleep 1
 systemctl restart $SERVICE
 sleep 6
 if systemctl is-active -q $SERVICE; then
