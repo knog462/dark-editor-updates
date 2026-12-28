@@ -1,7 +1,7 @@
 {
-  "version": "2.7.4",
+  "version": "2.8.0",
   "date": "2026-12-28",
-  "zip": "versoes/dark-editor-2.7.4.zip",
-  "sha256": "851f21c03bfa795d956885d4e352d7e99add583e945cc6f6227809c1303837b9",
-  "notes": "**Dark Editor 2.7.4: bot sem perguntas**\n\n- /vid e o vídeo: assim que o vídeo chega, já começa a editar e as versões voltam prontas.\n- O Auto Edição manda quantas versões junto (/vid 2); pelo celular vale o número da aba Servidor.\n- Vários bots, cada um com seu preset e quantos vídeos ao mesmo tempo; fila que espera quando o servidor fica sem memória ou disco.\n- Desliga sozinho cópias antigas do bot que ficaram rodando."
+  "zip": "versoes/dark-editor-2.8.0.zip",
+  "sha256": "4816f33365cb7a86295f38824a3a5cf2a22cc2170e958224ae4f3c01d099a500",
+  "notes": "**Dark Editor 2.8.0: preset rápido**\n\n- «Criar versão rápida» (aba Servidor do Auto Edição): cópia do preset com os mesmos valores, mas a edição sai uns 20 a 30% mais rápida. O original continua igual.\n- Bots do servidor sem perguntas: /vid e o vídeo."
 }
