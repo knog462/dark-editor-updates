@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Dark Editor — instalador do servidor (Ubuntu 22.04/24.04).
-# Uso (como root):  curl -fsSL https://raw.githubusercontent.com/knog462/dark-editor-updates/main/instalar_servidor.sh | bash
+# Uso: o Auto Edição (aba Servidor) roda este instalador sozinho por SSH.
 # Rodar de novo atualiza o app e mantém seus dados (config, presets).
 set -euo pipefail
 
@@ -40,7 +40,7 @@ for item in "$SRC"/* "$SRC"/.[!.]*; do
   if [ "$name" = servidor ]; then
     mkdir -p "$DIR/servidor"
     for f in "$item"/*; do
-      case "$(basename "$f")" in config.json|trabalho|sessao_bot*) continue;; esac
+      case "$(basename "$f")" in config.json|trabalho|sessao_bot*|status.json) continue;; esac
       cp -r "$f" "$DIR/servidor/"
     done
   else
@@ -57,29 +57,10 @@ echo "==> Preparando o Python…"
 
 CFG="$DIR/servidor/config.json"
 if [ ! -f "$CFG" ]; then
-  echo
-  echo "==> Dados do Telegram (digite aqui no servidor, não mande para ninguém)"
-  exec 3</dev/tty
-  read -r -p "Token do bot (do @BotFather): " TOKEN <&3
-  read -r -p "Seu ID do Telegram (do @userinfobot; vários separados por vírgula): " USERS <&3
-  read -r -p "api_id (my.telegram.org): " APIID <&3
-  read -r -p "api_hash (my.telegram.org): " APIHASH <&3
-  read -r -p "Quantos vídeos ao mesmo tempo? [1 ou 2] (Enter = 2): " SIM <&3
-  exec 3<&-
-  SIM=${SIM:-2}
-  TOKEN="$TOKEN" USERS="$USERS" APIID="$APIID" APIHASH="$APIHASH" SIM="$SIM" CFG="$CFG" \
-  python3 - <<'PY'
-import json, os
-users = [int(u) for u in os.environ["USERS"].replace(" ", "").split(",") if u]
-cfg = {"api_id": int(os.environ["APIID"].strip()), "api_hash": os.environ["APIHASH"].strip(),
-       "bot_token": os.environ["TOKEN"].strip(), "usuarios": users,
-       "simultaneos": max(1, min(2, int(os.environ["SIM"] or 2)))}
-open(os.environ["CFG"], "w").write(json.dumps(cfg, indent=2))
-PY
-  chmod 600 "$CFG"
-else
-  echo "==> Configuração do Telegram já existe (mantida)."
+  echo '{"bots": [], "usuarios": []}' > "$CFG"
+  echo "==> Configure os bots na aba Servidor do Auto Edição."
 fi
+chmod 600 "$CFG"
 
 echo "==> Ligando o serviço (liga sozinho quando o servidor reinicia)…"
 cat > /etc/systemd/system/$SERVICE.service <<EOF
@@ -105,7 +86,7 @@ systemctl restart $SERVICE
 sleep 6
 if systemctl is-active -q $SERVICE; then
   echo
-  echo "✅ Pronto! O bot está ligado. Abra o Telegram: ele te mandou uma mensagem."
+  echo "✅ Pronto! O serviço está ligado."
   echo "   Ver o que está acontecendo:  journalctl -u $SERVICE -f"
 else
   echo "❌ O bot não ligou. Veja o erro com:  journalctl -u $SERVICE -n 40"
