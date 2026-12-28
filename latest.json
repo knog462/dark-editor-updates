@@ -1,7 +1,7 @@
 {
-  "version": "2.6.0",
-  "date": "2026-12-27",
-  "zip": "versoes/dark-editor-2.6.0.zip",
-  "sha256": "ca0e91673a11fc4ef757c59272f5bce53cc9c73dbdcb5ab2de81d144e3d349aa",
-  "notes": "**Dark Editor 2.6.0: Medir edições, memória e mais velocidade**\n\n- Tela nova «Medir edições»: ficha de cada edição (diferença, variedade, estrago, melhor nível e veredito), combinações das melhores e preset com todas as boas.\n- Memória das edições: vídeo já medido não é medido de novo.\n- Aprender preset: continuar de onde parou (queda de luz), começar das melhores edições e garantir N cópias diferentes entre si.\n- Mais rápido: cada vídeo é analisado uma vez só e as cópias de teste das rodadas saem em 720p."
+  "version": "2.7.0",
+  "date": "2026-12-28",
+  "zip": "versoes/dark-editor-2.7.0.zip",
+  "sha256": "1c4d2c3d635644e7de5a40c8e1f25ea215b5f5fa26d5d93ae2ffeab048a46081",
+  "notes": "**Dark Editor 2.7.0: API local e bot do Telegram**\n\n- API local (Configurações → API local): o Dark Page pede as variações ao Dark Editor e recebe os vídeos prontos.\n- Pasta «servidor»: bot do Telegram que roda as variações num servidor, sem precisar do PC ligado."
 }
