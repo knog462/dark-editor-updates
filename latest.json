@@ -1,7 +1,7 @@
 {
-  "version": "2.7.2",
+  "version": "2.7.3",
   "date": "2026-12-28",
-  "zip": "versoes/dark-editor-2.7.2.zip",
-  "sha256": "4471db7ad4f59a61a2ecd513d5e46a89bef25c2bb86001b4d5ae0351a53a1f5d",
-  "notes": "**Dark Editor 2.7.2: bots do servidor**\n\n- Os bots do servidor funcionam igual ao bot que o Auto Edição usa: /vid, vídeo, quantas versões, Confirmar.\n- Vários bots, cada um com seu preset e quantos vídeos faz ao mesmo tempo.\n- Fila que espera sozinha quando o servidor fica sem memória ou disco.\n- Tudo configurado pela aba Servidor do Auto Edição.\n- Aproveita o bot que já estava configurado na versão 2.7.0."
+  "zip": "versoes/dark-editor-2.7.3.zip",
+  "sha256": "bf63a8624f38f9d10479eb28375c456d9eb66327642569533aaede183953b203",
+  "notes": "**Dark Editor 2.7.3: bot sem perguntas**\n\n- /vid e o vídeo: assim que o vídeo chega, já começa a editar e as versões voltam prontas.\n- O Auto Edição manda quantas versões junto (/vid 2); pelo celular vale o número da aba Servidor.\n- Vários bots, cada um com seu preset e quantos vídeos ao mesmo tempo; fila que espera quando o servidor fica sem memória ou disco."
 }
