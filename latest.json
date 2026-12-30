@@ -1,7 +1,7 @@
 {
-  "version": "2.9.0",
+  "version": "2.9.1",
   "date": "2026-12-29",
-  "zip": "versoes/dark-editor-2.9.0.zip",
-  "sha256": "db98cb6f1211880f98bf52c99b2ab2797eafcc6fbbf2a3e84c55741f568c4d1e",
-  "notes": "**Dark Editor 2.9.0: aprender preset rápido e leve**\n\n- Aprender preset → Objetivo → «Rápido e leve»: procura o preset mais leve que nunca dá CÓPIA (PARECIDO vale).\n- Mede o custo de cada edição, começa sem as pesadas e não passa do tempo máximo por vídeo no servidor.\n- Salva como «… (Rápido)», já no motor leve."
+  "zip": "versoes/dark-editor-2.9.1.zip",
+  "sha256": "1a950a8bda6e710bb63532d4f1f721f06e16c9240cc87e0d098ab7444e940668",
+  "notes": "**Dark Editor 2.9.1: aprender preset rápido e leve**\n\n- Aprender preset → Objetivo → «Rápido e leve»: procura o preset mais leve que nunca dá CÓPIA (PARECIDO vale).\n- Mede o custo de cada edição, começa sem as pesadas e não passa do tempo máximo por vídeo no servidor.\n- Salva como «… (Rápido)», já no motor leve.\n- Bot do servidor: recebe e devolve os vídeos em vários pedaços ao mesmo tempo (bem mais rápido) e começa a editar na hora."
 }
