@@ -1,7 +1,7 @@
 {
-  "version": "2.8.1",
-  "date": "2026-12-28",
-  "zip": "versoes/dark-editor-2.8.1.zip",
-  "sha256": "5e323af726fa0c9c415a1260c4631a46a2cdbb2ba15d485d32ac626366854fdf",
-  "notes": "**Dark Editor 2.8.1: preset rápido mais rápido**\n\n- Versão rápida do preset junta giro, câmera e perspectiva 3D numa passada só e faz os tons divididos com tabela: no preset testado, de 74 s para 49 s.\n- O preset original continua igual."
+  "version": "2.9.0",
+  "date": "2026-12-29",
+  "zip": "versoes/dark-editor-2.9.0.zip",
+  "sha256": "db98cb6f1211880f98bf52c99b2ab2797eafcc6fbbf2a3e84c55741f568c4d1e",
+  "notes": "**Dark Editor 2.9.0: aprender preset rápido e leve**\n\n- Aprender preset → Objetivo → «Rápido e leve»: procura o preset mais leve que nunca dá CÓPIA (PARECIDO vale).\n- Mede o custo de cada edição, começa sem as pesadas e não passa do tempo máximo por vídeo no servidor.\n- Salva como «… (Rápido)», já no motor leve."
 }
